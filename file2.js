@@ -1,2 +1,2 @@
-const a=10;
-module.exports=a;
+// const a=10;
+// module.exports=a;
